@@ -9,9 +9,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=f3bb3e23">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header.svg?v=0d02a5a1">
-  <img src="assets/header.svg?v=0d02a5a1" width="100%" alt="Zeffut — 27 dépôts, 36 étoiles, 9701 commits sur 12 mois">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=d6388550">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header.svg?v=81dfbb06">
+  <img src="assets/header.svg?v=81dfbb06" width="100%" alt="Zeffut — 27 dépôts, 36 étoiles, 9701 commits sur 12 mois">
 </picture>
 
 <a href="https://github.com/Zeffut?tab=repositories"><b>27 dépôts</b></a>&nbsp; · &nbsp;<a href="https://github.com/Zeffut?tab=followers"><b>12 abonnés</b></a>&nbsp; · &nbsp;<span>France</span>
@@ -29,7 +29,7 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=e90638b1">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity.svg?v=f913eb34">
-  <img src="assets/activity.svg?v=f913eb34" width="100%" alt="Calendrier de contributions : 9935 contributions sur l’année, série en cours de 38 jours, record 54 jours.">
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=45b9e719">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity.svg?v=126de262">
+  <img src="assets/activity.svg?v=126de262" width="100%" alt="Calendrier de contributions : 9935 contributions sur l’année, série en cours de 38 jours, record 54 jours.">
 </picture>
