@@ -9,9 +9,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=45e54d8c">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header.svg?v=cc13a6cc">
-  <img src="assets/header.svg?v=cc13a6cc" width="100%" alt="Zeffut — 28 dépôts, 36 étoiles, 9720 commits sur 12 mois">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=549839db">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header.svg?v=e5a7a549">
+  <img src="assets/header.svg?v=e5a7a549" width="100%" alt="Zeffut — 28 dépôts, 36 étoiles, 9727 commits sur 12 mois">
 </picture>
 
 <a href="https://github.com/Zeffut?tab=repositories"><b>28 dépôts</b></a>&nbsp; · &nbsp;<a href="https://github.com/Zeffut?tab=followers"><b>12 abonnés</b></a>&nbsp; · &nbsp;<span>France</span>
@@ -23,13 +23,13 @@
 <!-- perso:end -->
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg?v=9219363c">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg?v=f00f7b69">
-  <img src="assets/stats.svg?v=f00f7b69" width="100%" alt="Activité sur 12 mois : 9720 commits, 91 pull requests, 108 issues, 10 revues. Langage principal : Rust.">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg?v=9468e5c4">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg?v=78b30db9">
+  <img src="assets/stats.svg?v=78b30db9" width="100%" alt="Activité sur 12 mois : 9727 commits, 91 pull requests, 108 issues, 10 revues. Langage principal : Rust.">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=f94ef110">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity.svg?v=ce773da1">
-  <img src="assets/activity.svg?v=ce773da1" width="100%" alt="Calendrier de contributions : 9955 contributions sur l’année, série en cours de 1 jours, record 54 jours.">
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=9d695b6c">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity.svg?v=335896b1">
+  <img src="assets/activity.svg?v=335896b1" width="100%" alt="Calendrier de contributions : 9962 contributions sur l’année, série en cours de 1 jours, record 54 jours.">
 </picture>
