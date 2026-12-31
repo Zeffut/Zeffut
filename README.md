@@ -9,9 +9,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=90d5bcbe">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header.svg?v=f2074fde">
-  <img src="assets/header.svg?v=f2074fde" width="100%" alt="Zeffut — 13 dépôts, 18 étoiles, 10145 commits sur 12 mois">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=8c4cdcf0">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header.svg?v=3f5419c8">
+  <img src="assets/header.svg?v=3f5419c8" width="100%" alt="Zeffut — 13 dépôts, 18 étoiles, 10145 commits sur 12 mois">
 </picture>
 
 <a href="https://github.com/Zeffut?tab=repositories"><b>13 dépôts</b></a>&nbsp; · &nbsp;<a href="https://github.com/Zeffut?tab=followers"><b>12 abonnés</b></a>&nbsp; · &nbsp;<span>France</span>
